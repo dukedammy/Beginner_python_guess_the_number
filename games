@@ -1,0 +1,34 @@
+import random
+
+game = "Hello, welcome to Dee Guess game"
+print(game)
+name_game = input("What's your gamer tag?")
+print(f"Hi, {name_game}!")
+rules = "Here are the rules for the game"
+print(rules)
+proceed = input("Do you want to proceed?, (yes/ no): ")
+if proceed.strip().lower() == "yes":
+    print("You have 5 chances to get the answers of this game correctly, if not, you lose!!!!"
+          ""
+          " SHALL WE BEGIN")
+else:
+    print("Awwn, come back soon")
+
+max_guesses = 5
+low_number = 0
+high_number = 10
+secret_number = random.randint(low_number, high_number)
+limit_guess = max_guesses
+secret_guesses = int(input("Now, pick your number!"))
+while secret_guesses > 0:
+    secret_guess = int(input("Now, pick your number! "))
+    limit_guess -= 1
+
+    if secret_guess == secret_number:
+        print("You guessed right!")
+        break
+    else:
+        print("Wrong guess!")
+
+
+
